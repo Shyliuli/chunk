@@ -1,2 +1,0 @@
-Ok
-Added rule to AGENTS.md template requiring completion of all tasks before exiting; cargo check passed.
